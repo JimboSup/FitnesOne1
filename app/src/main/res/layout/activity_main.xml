@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="@color/background"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center">
+
+    <!-- ЗАГОЛОВОК - ВЫСОКО СВЕРХУ -->
+    <TextView
+        android:text="FitnesOne"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_main"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="80dp"/>
+
+    <!-- КАРТОЧКИ МЕНЮ - ТОЧНО ПО ЦЕНТРУ ЭКРАНА -->
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_gravity="center">
+
+        <!-- КАРТОЧКА ТРЕНИРОВКИ -->
+        <LinearLayout
+            android:id="@+id/btnTrainings"
+            android:orientation="horizontal"
+            android:background="@color/card"
+            android:padding="20dp"
+            android:layout_marginBottom="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center">
+
+            <TextView
+                android:text="🏋"
+                android:textSize="24sp"
+                android:layout_marginRight="16dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:text="Тренировки"
+                android:textSize="20sp"
+                android:textColor="@color/text_main"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <!-- КАРТОЧКА ПРОГРЕССА -->
+        <LinearLayout
+            android:id="@+id/btnProgress"
+            android:orientation="horizontal"
+            android:background="@color/card"
+            android:padding="20dp"
+            android:layout_marginBottom="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center">
+
+            <TextView
+                android:text="📊"
+                android:textSize="24sp"
+                android:layout_marginRight="16dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:text="Прогресс"
+                android:textSize="20sp"
+                android:textColor="@color/text_main"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <!-- КАРТОЧКА ПРОФИЛЯ -->
+        <LinearLayout
+            android:id="@+id/btnProfile"
+            android:orientation="horizontal"
+            android:background="@color/card"
+            android:padding="20dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center">
+
+            <TextView
+                android:text="👤"
+                android:textSize="24sp"
+                android:layout_marginRight="16dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:text="Профиль"
+                android:textSize="20sp"
+                android:textColor="@color/text_main"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- ПОДЗАГОЛОВОК - НИЗКО ВНИЗУ -->
+    <TextView
+        android:text="Тренируйся осознанно"
+        android:textSize="16sp"
+        android:textColor="@color/text_secondary"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="80dp"/>
+
+</LinearLayout>

@@ -1,0 +1,56 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="@color/background"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- КНОПКА НАЗАД -->
+    <TextView
+        android:id="@+id/btnBackProgress"
+        android:text="← Назад"
+        android:textSize="16sp"
+        android:textColor="@color/text_main"
+        android:padding="8dp"
+        android:layout_marginBottom="24dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:text="Прогресс"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_main"
+        android:layout_marginBottom="24dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:text="📅 Тренировок выполнено: 12"
+        android:textSize="18sp"
+        android:textColor="@color/text_main"
+        android:background="@color/card"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:text="⭐ Уровень: Новичок"
+        android:textSize="18sp"
+        android:textColor="@color/text_main"
+        android:background="@color/card"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:text="⏱ Общее время: 3 ч 20 мин"
+        android:textSize="18sp"
+        android:textColor="@color/text_main"
+        android:background="@color/card"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+</LinearLayout>
